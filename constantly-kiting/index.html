@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>Constantly Kiting Manager</title>
+  <meta name="description" content="Booking and management system for Constantly Kiting, Langebaan South Africa"/>
+  <meta name="theme-color" content="#0a7ea4"/>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="styles.css"/>
+
+  <!-- React (browser build — no bundler needed) -->
+  <script crossorigin src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
+  <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
+  <!-- Babel so we can write JSX without a build step -->
+  <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+</head>
+<body>
+  <div id="root">
+    <!-- Loading state shown while JS parses -->
+    <div style="display:flex;align-items:center;justify-content:center;height:100vh;font-family:'DM Sans',sans-serif;color:#0a7ea4;font-size:18px;gap:12px;">
+      <span style="font-size:32px">🪁</span> Loading Constantly Kiting Manager…
+    </div>
+  </div>
+
+  <!-- App scripts — ORDER MATTERS -->
+  <script type="text/babel" src="js/utils.js"></script>
+  <script type="text/babel" src="js/data.js"></script>
+  <script type="text/babel" src="js/components.js"></script>
+  <script type="text/babel" src="js/tabs/Dashboard.js"></script>
+  <script type="text/babel" src="js/tabs/Clients.js"></script>
+  <script type="text/babel" src="js/tabs/Booking.js"></script>
+  <script type="text/babel" src="js/tabs/ManageBooking.js"></script>
+  <script type="text/babel" src="js/tabs/Invoices.js"></script>
+  <script type="text/babel" src="js/tabs/Planner.js"></script>
+  <script type="text/babel" src="js/tabs/Payments.js"></script>
+  <script type="text/babel" src="js/tabs/Reports.js"></script>
+  <script type="text/babel" src="js/tabs/Admin.js"></script>
+  <script type="text/babel" src="js/App.js"></script>
+</body>
+</html>
